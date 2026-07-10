@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "librexmanager"
+version = "0.1.0"
+description = "A clean object-oriented library management system."
+readme = "README.md"
+requires-python = ">=3.8"
+
+authors = [
+    { name="sadranosaurusrex", email="msmohamadi1385@gmail.com" }
+]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/sadranosaurusrex/LibREXmanager"
+Repository = "https://github.com/sadranosaurusrex/LibREXmanager.git"
+"Bug Tracker" = "https://github.com/sadranosaurusrex/LibREXmanager/issues"
+
+[project.scripts]
+librex = "librexmanager.core:main"

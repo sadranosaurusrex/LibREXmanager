@@ -1,0 +1,23 @@
+Metadata-Version: 2.4
+Name: librexmanager
+Version: 0.1.0
+Summary: A clean object-oriented library management system.
+Author-email: sadranosaurusrex <msmohamadi1385@gmail.com>
+Project-URL: Homepage, https://github.com/sadranosaurusrex/LibREXmanager
+Project-URL: Repository, https://github.com/sadranosaurusrex/LibREXmanager.git
+Project-URL: Bug Tracker, https://github.com/sadranosaurusrex/LibREXmanager/issues
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Dynamic: license-file
+
+# LibrexManager
+
+A localized, clean library cataloging system written in modern Python.
+
+## Installation
+Run from the root directory:
+```bash
+pip install -e .

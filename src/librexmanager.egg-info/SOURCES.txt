@@ -1,0 +1,13 @@
+LICENSE
+README.md
+pyproject.toml
+src/librexmanager/__init__.py
+src/librexmanager/core.py
+src/librexmanager/library.py
+src/librexmanager/utils.py
+src/librexmanager.egg-info/PKG-INFO
+src/librexmanager.egg-info/SOURCES.txt
+src/librexmanager.egg-info/dependency_links.txt
+src/librexmanager.egg-info/entry_points.txt
+src/librexmanager.egg-info/top_level.txt
+tests/test_core.py
